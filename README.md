@@ -114,22 +114,6 @@
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Mrigakshi-Rathore&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=6C63FF&icon_color=6C63FF&text_color=c9d1d9" height="180em"/>
-&nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mrigakshi-Rathore&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=6C63FF&text_color=c9d1d9" height="180em"/>
-
-<br/><br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=Mrigakshi-Rathore&theme=algolia&no-frame=true&no-bg=true&margin-w=6&column=6" />
-
-</div>
-
----
-
 ## 🤝 Connect With Me
 
 <div align="center">
