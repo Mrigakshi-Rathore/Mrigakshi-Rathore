@@ -3,10 +3,6 @@
 <!-- ANIMATED HEADER -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Mrigakshi%20Rathore&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=CSE%20Student%20%7C%20Open%20Source%20%7C%20DSA%20%7C%20Web%20Dev&descAlignY=55&descSize=16" />
 
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=6C63FF&center=true&vCenter=true&width=650&lines=👋+Hey%2C+I'm+Mrigakshi+Rathore!;🎓+3rd+Year+CSE+%40+SKIT+Jaipur;🌍+Open+Source+Contributor;🧩+DSA+Explorer+%7C+250%2B+Problems+Solved;💻+Building+one+commit+at+a+time..." alt="Typing SVG" />
-
 <br/><br/>
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Mrigakshi-Rathore&color=6C63FF&style=for-the-badge&label=Profile+Views)
