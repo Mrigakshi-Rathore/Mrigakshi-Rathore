@@ -1,151 +1,24 @@
- <div align="center">
-
-<!-- ANIMATED HEADER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Mrigakshi%20Rathore&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Software%20Engineering%20%7C%20DSA%20%7C%20Web%20Development%20%7C%20Open%20Source&descAlignY=55&descSize=14" width="100%"/>
-
-</div>
-
-<br/>
-
----
-
-<img align="right" alt="Coding Girl" width="350" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif"/>
-
-### 👩‍💻 About Me
-
-<br/>
-
-🎓 &nbsp; **B.Tech CSE** — SKIT, Jaipur *(3rd Year)*
-
-💻 &nbsp; Passionate about **Software Development & DSA**
-
-🌐 &nbsp; Exploring **Full Stack Web Development**
-
-🌍 &nbsp; Active **Open Source Contributor**
-
-🏆 &nbsp; **Flipkart GRiD 8.0** — National Semi-Finalist
-
-🥇 &nbsp; **GSSoC 2026** — Top 50 Winner
-
-🚀 &nbsp; Building projects and learning new technologies
-
-📩 &nbsp; **[Let's Connect](mailto:mrigakshi2507@gmail.com)**
-
-<br clear="right"/>
-
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-### Languages
-
-<img src="https://skillicons.dev/icons?i=c,cpp,java,js,sql&theme=dark" />
-
-### Frontend Development
-
-<img src="https://skillicons.dev/icons?i=html,css,react,tailwind&theme=dark" />
-
-### Backend & Database
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,firebase&theme=dark" />
-
-### Tools & Platforms
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel&theme=dark" />
-
-</div>
-
----
-
-## 💼 Experience & Contributions
-
-<details>
-<summary>👩‍🏫 <b>Mentor & Project Admin — Winter of Code Social 2025</b></summary>
-<br/>
-
-- Mentored open-source contributors.
-- Assisted with project administration and contribution workflows.
-- Helped contributors understand issues, pull requests and GitHub collaboration.
-
-</details>
-
-<details>
-<summary>🌍 <b>Open Source Contributor — GirlScript Summer of Code 2025</b></summary>
-<br/>
-
-- Contributed to open-source projects.
-- Worked on improvements through GitHub issues and pull requests.
-- Achieved Explorer Rank 114 (Top 45).
-
-</details>
-
-<details>
-<summary>🔥 <b>Super Contributor — Hacktoberfest 2025</b></summary>
-<br/>
-
-- Contributed to multiple open-source repositories.
-- Worked with Git, GitHub and collaborative development workflows.
-
-</details>
-
-<details>
-<summary>💻 <b>Frontend Developer — KISTechno Software, Jaipur</b></summary>
-<br/>
-
-- Completed hands-on industrial training in MERN Stack Development.
-- Worked on frontend development and responsive web interfaces.
-- Practised building maintainable user interfaces.
-
-</details>
-
----
-
-## 🏆 Achievements & Recognition
-
-<div align="center">
-
-| Achievement | Recognition |
-|:---|:---:|
-| Flipkart GRiD 8.0 | 🇮🇳 National Semi-Finalist |
-| GSSoC 2026 | 🥇 Top 50 Winner |
-| GSSoC 2026 Mentor | Rank 16 – Top 50 |
-| GSSoC 2026 Campus Ambassador | Rank 39 – Top 50 |
-| Elite Hack 1.0 | 🏆 Best UI/UX Winner |
-| NPTEL Java | 92% |
-| NPTEL Soft Skills | Elite + Gold – Top 2% |
-| NPTEL Programming in C | Elite – 76% |
-
-</div>
-
----
+# 💫 About Me:
+🔭 I’m currently working on Full-Stack Development projects and AI-powered applications<br><br>👯 I’m looking to collaborate on Open Source projects, Web Development, and impactful tech ideas<br><br>🌱 I’m currently learning Data Structures & Algorithms, Full-Stack Development<br><br>💬 Ask me about C++, DSA, Web Development, Open Source.<br><br>⚡ Fun fact: I believe consistency beats perfection, and every bug has something to teach!
 
 
-## 🤝 Connect With Me
+## 🌐 Socials:
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/mrigakshi_rathore) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/mrigakshi-rathore) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mrigakshi2507@gmail.com) 
 
-<div align="center">
+# 💻 Tech Stack:
+![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=Mrigakshi-Rathore&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=Mrigakshi-Rathore&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=Mrigakshi-Rathore&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-<a href="https://www.linkedin.com/in/mrigakshi-rathore/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=Mrigakshi-Rathore&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
-<a href="mailto:mrigakshi2507@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
-<a href="https://github.com/Mrigakshi-Rathore">
-<img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+### 🔝 Top Contributed Repo
+![](https://github-contributor-stats.vercel.app/api?username=Mrigakshi-Rathore&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
-<br/><br/>
-
----
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
-
-### ✨ "Learn continuously. Build consistently. Grow relentlessly."
-
-⭐ Thanks for visiting my profile!
-
-</div>
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
